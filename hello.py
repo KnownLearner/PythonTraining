@@ -10,6 +10,8 @@ def odd_even(num: int) -> bool:
     :return bool:
     """
     if num % 2 == 0:
+        print("Even")
         return True
     else:
+        print("odd")
         return False
