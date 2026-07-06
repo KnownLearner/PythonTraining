@@ -13,5 +13,5 @@ def odd_even(num: int) -> bool:
         print("Even")
         return True
     else:
-        print("Odd")
+        print("odd")
         return False
